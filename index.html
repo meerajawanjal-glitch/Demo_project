@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandal Store | Premium Footwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-strip">
+      <span>Free shipping over $79</span>
+      <span>Summer Sale: Up to 45% off selected sandals</span>
+    </div>
+
+    <nav class="navbar">
+      <a class="brand" href="#home" data-page-link="home" aria-label="Sandal Store home">
+        <span class="brand-mark">S</span>
+        <span>Sandal Store</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#home" data-page-link="home">Home</a>
+        <a href="#men" data-page-link="men">Men's Sandals</a>
+        <a href="#women" data-page-link="women">Women's Sandals</a>
+        <a href="#kids" data-page-link="kids">Kids Footwear</a>
+        <a href="#about" data-page-link="about">About</a>
+        <a href="#contact" data-page-link="contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-page-link="cart" aria-label="Open cart">
+          <span class="icon">🛒</span>
+          <span class="count cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="home" data-page="home">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">New season arrivals</p>
+          <h1>Step into comfort with premium sandals.</h1>
+          <p>Discover refined everyday footwear inspired by modern Indian retail favorites, built for workdays, travel, weekends, and everything between.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#featured">Shop Collection</a>
+            <button class="secondary-btn" type="button" data-page-link="men">Explore Men's</button>
+          </div>
+        </div>
+        <div class="offer-card">
+          <span>Latest Offer</span>
+          <strong>Flat 30% Off</strong>
+          <p>On comfort soles and leather-look styles</p>
+          <button type="button" data-page-link="women">Grab Deal</button>
+        </div>
+      </div>
+
+      <section class="section categories">
+        <div class="section-heading">
+          <p class="eyebrow">Shop by category</p>
+          <h2>Find your perfect pair</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card" data-page-link="men">
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=80" alt="Men's brown sandals">
+            <div>
+              <h3>Men's Sandals</h3>
+              <p>Smart casual, cushioned, and rugged outdoor pairs.</p>
+            </div>
+          </article>
+          <article class="category-card" data-page-link="women">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" alt="Women's premium sandals">
+            <div>
+              <h3>Women's Sandals</h3>
+              <p>Elegant flats, wedges, slides, and festive styles.</p>
+            </div>
+          </article>
+          <article class="category-card" data-page-link="kids">
+            <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=80" alt="Kids colorful footwear">
+            <div>
+              <h3>Kids Footwear</h3>
+              <p>Lightweight, playful, secure, and school-ready footwear.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-heading with-search">
+          <div>
+            <p class="eyebrow">Featured sandals</p>
+            <h2>Top picks this week</h2>
+          </div>
+          <label class="search-box">
+            <span>🔎</span>
+            <input type="search" id="productSearch" placeholder="Search sandals, slides, kids...">
+          </label>
+        </div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </section>
+
+      <section class="section offers">
+        <div class="offer-band">
+          <div>
+            <p class="eyebrow">Limited period offers</p>
+            <h2>Buy 2 pairs and get extra 10% off</h2>
+            <p>Stackable savings on selected comfort sandals, monsoon-friendly slippers, and kids footwear.</p>
+          </div>
+          <button class="primary-btn" type="button" data-page-link="cart">View Cart</button>
+        </div>
+        <div class="mini-offers">
+          <article><strong>15%</strong><span>Student discount</span></article>
+          <article><strong>24h</strong><span>Express dispatch</span></article>
+          <article><strong>45%</strong><span>Clearance deals</span></article>
+        </div>
+      </section>
+
+      <section class="section reviews">
+        <div class="section-heading">
+          <p class="eyebrow">Customer reviews</p>
+          <h2>Loved by comfort-first shoppers</h2>
+        </div>
+        <div class="review-grid">
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>"The leather-look sandals feel premium and stayed comfortable through a full travel day."</p>
+            <strong>Aarav Mehta</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>"Beautiful colors, quick delivery, and the size guide was accurate for my daughter."</p>
+            <strong>Nisha Rao</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★☆</div>
+            <p>"Clean design and great grip. The office casual pairs look much more expensive than they are."</p>
+            <strong>Rohan Kapoor</strong>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="men" data-page="men">
+      <div class="page-hero men-hero">
+        <p class="eyebrow">Men's collection</p>
+        <h1>Comfort-built sandals for daily momentum.</h1>
+      </div>
+      <section class="section">
+        <div class="section-heading with-search">
+          <div>
+            <p class="eyebrow">Men's sandals</p>
+            <h2>Smart, rugged, and relaxed</h2>
+          </div>
+          <label class="search-box">
+            <span>🔎</span>
+            <input type="search" class="category-search" data-category="men" placeholder="Search men's styles...">
+          </label>
+        </div>
+        <div class="product-grid" data-product-list="men"></div>
+      </section>
+    </section>
+
+    <section class="page" id="women" data-page="women">
+      <div class="page-hero women-hero">
+        <p class="eyebrow">Women's collection</p>
+        <h1>Elegant sandals with all-day ease.</h1>
+      </div>
+      <section class="section">
+        <div class="section-heading with-search">
+          <div>
+            <p class="eyebrow">Women's sandals</p>
+            <h2>Polished flats, slides, and wedges</h2>
+          </div>
+          <label class="search-box">
+            <span>🔎</span>
+            <input type="search" class="category-search" data-category="women" placeholder="Search women's styles...">
+          </label>
+        </div>
+        <div class="product-grid" data-product-list="women"></div>
+      </section>
+    </section>
+
+    <section class="page" id="kids" data-page="kids">
+      <div class="page-hero kids-hero">
+        <p class="eyebrow">Kids footwear</p>
+        <h1>Play-ready pairs for little feet.</h1>
+      </div>
+      <section class="section">
+        <div class="section-heading with-search">
+          <div>
+            <p class="eyebrow">Kids footwear</p>
+            <h2>Secure, colorful, and lightweight</h2>
+          </div>
+          <label class="search-box">
+            <span>🔎</span>
+            <input type="search" class="category-search" data-category="kids" placeholder="Search kids footwear...">
+          </label>
+        </div>
+        <div class="product-grid" data-product-list="kids"></div>
+      </section>
+    </section>
+
+    <section class="page" id="product" data-page="product">
+      <section class="section product-detail" id="productDetail"></section>
+    </section>
+
+    <section class="page" id="cart" data-page="cart">
+      <div class="page-title">
+        <p class="eyebrow">Shopping bag</p>
+        <h1>Your Cart</h1>
+      </div>
+      <section class="section cart-layout">
+        <div class="cart-items" id="cartItems"></div>
+        <aside class="cart-summary">
+          <h2>Order Summary</h2>
+          <div><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+          <div><span>Discount</span><strong id="cartDiscount">-$0.00</strong></div>
+          <div><span>Shipping</span><strong>Free</strong></div>
+          <hr>
+          <div class="total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+          <button class="primary-btn full-btn" type="button">Checkout</button>
+        </aside>
+      </section>
+    </section>
+
+    <section class="page" id="about" data-page="about">
+      <div class="page-title">
+        <p class="eyebrow">About Sandal Store</p>
+        <h1>Premium footwear, thoughtfully priced.</h1>
+      </div>
+      <section class="section about-layout">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80" alt="Premium footwear display">
+        <div>
+          <h2>Designed for modern everyday movement</h2>
+          <p>Sandal Store curates versatile sandals and footwear for families who want comfort, strong design, and dependable value. Our collection blends premium textures, cushioned soles, durable straps, and clean silhouettes for city life and weekend escapes.</p>
+          <p>We focus on easy browsing, transparent pricing, quick delivery, and responsive support so your footwear shopping feels simple from first click to first step.</p>
+          <div class="stats">
+            <span><strong>8k+</strong> Happy customers</span>
+            <span><strong>120+</strong> Styles</span>
+            <span><strong>4.8</strong> Average rating</span>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="contact" data-page="contact">
+      <div class="page-title">
+        <p class="eyebrow">Contact us</p>
+        <h1>We are here to help you find the right fit.</h1>
+      </div>
+      <section class="section contact-layout">
+        <form class="contact-form">
+          <label>Full Name<input type="text" placeholder="Your name" required></label>
+          <label>Email Address<input type="email" placeholder="you@example.com" required></label>
+          <label>Subject<input type="text" placeholder="Order help, sizing, returns..." required></label>
+          <label>Message<textarea rows="5" placeholder="Tell us how we can help" required></textarea></label>
+          <button class="primary-btn" type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+          <h2>Store Location</h2>
+          <p>42 Comfort Avenue, Central Market, New Delhi, India</p>
+          <p><strong>Email:</strong> support@sandalstore.example</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <iframe title="Google Maps location" src="https://www.google.com/maps?q=Connaught%20Place%20New%20Delhi&output=embed" loading="lazy"></iframe>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="#home" data-page-link="home">
+        <span class="brand-mark">S</span>
+        <span>Sandal Store</span>
+      </a>
+      <p>Premium sandals and family footwear for everyday comfort.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#men" data-page-link="men">Men's Sandals</a>
+      <a href="#women" data-page-link="women">Women's Sandals</a>
+      <a href="#kids" data-page-link="kids">Kids Footwear</a>
+      <a href="#cart" data-page-link="cart">Cart</a>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <a href="#about" data-page-link="about">About Us</a>
+      <a href="#contact" data-page-link="contact">Contact Us</a>
+      <a href="#contact" data-page-link="contact">Returns</a>
+      <a href="#contact" data-page-link="contact">Shipping</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Twitter">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
